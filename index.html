@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BURGER TOC</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-8 p-4">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">BUREGR TOC Menu</h2>
+                <div class="input-group w-50">
+                    <input type="text" id="searchBar" class="form-control" placeholder="Search menu...">
+                   
+                </div>
+            </div>
+
+            <div class="row g-3" id="menu-container">
+                <div class="col-md-3">
+                    <div class="card menu-card h-100 text-center">
+                        <img src="images/classicmelt.jpg" class="card-img-top item-img" alt="classicmelt">
+                        <div class="card-body">
+                            <h5 class="card-title">classicmelt</h5>
+                            <p class="text-muted">120 PHP</p>
+                            <input type="number" id="qty-classicmelt" class="form-control mb-2" value="1" min="1">
+                            <button class="btn btn-primary w-100" onclick="addToOrder('classicmelt', 60, 'qty-classicmelt')">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card menu-card h-100 text-center">
+                        <img src="images/baconking.jpg" class="card-img-top item-img" alt="baconking">
+                        <div class="card-body">
+                            <h5 class="card-title">baconking</h5>
+                            <p class="text-muted">150 PHP</p>
+                            <input type="number" id="qty-baconking" class="form-control mb-2" value="1" min="1">
+                            <button class="btn btn-primary w-100" onclick="addToOrder('baconking', 20, 'qty-baconking')">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card menu-card h-100 text-center">
+                        <img src="images/spicyheat.jpg" class="card-img-top item-img" alt="spicyheat">
+                        <div class="card-body">
+                            <h5 class="card-title">spicyheat</h5>
+                            <p class="text-muted">140 PHP</p>
+                            <input type="number" id="qty-spicyheat" class="form-control mb-2" value="1" min="1">
+                            <button class="btn btn-primary w-100" onclick="addToOrder('spicyheat', 25, 'qty-spicyheat')">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card menu-card h-100 text-center">
+                        <img src="images/veggiegrill.jpg" class="card-img-top item-img" alt="veggiegrill">
+                        <div class="card-body">
+                            <h5 class="card-title">veggiegrill</h5>
+                            <p class="text-muted">160 PHP</p>
+                            <input type="number" id="qty-veggiegrill" class="form-control mb-2" value="1" min="1">
+                            <button class="btn btn-primary w-100" onclick="addToOrder('veggiegrill', 20, 'qty-veggiegrill')">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card menu-card h-100 text-center">
+                        <img src="images/swissmushroom.jpg" class="card-img-top item-img" alt="swissmushroom">
+                        <div class="card-body">
+                            <h5 class="card-title">swissmushroom</h5>
+                            <p class="text-muted">170 PHP</p>
+                            <input type="number" id="qty-swissmushroom" class="form-control mb-2" value="1" min="1">
+                            <button class="btn btn-primary w-100" onclick="addToOrder('swissmushroom', 20, 'qty-swissmushroom')">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card menu-card h-100 text-center">
+                        <img src="images/tripplestack.jpg" class="card-img-top item-img" alt="tripplestack">
+                        <div class="card-body">
+                            <h5 class="card-title">tripplestack</h5>
+                            <p class="text-muted">200 PHP</p>
+                            <input type="number" id="qty-tripplestack" class="form-control mb-2" value="1" min="1">
+                            <button class="btn btn-primary w-100" onclick="addToOrder('tripplestack', 20, 'qty-tripplestack')">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card menu-card h-100 text-center">
+                        <img src="images/alohapineapple.jpg" class="card-img-top item-img" alt="alohapineapple">
+                        <div class="card-body">
+                            <h5 class="card-title">alohapineapple</h5>
+                            <p class="text-muted">170 PHP</p>
+                            <input type="number" id="qty-alohapineapple" class="form-control mb-2" value="1" min="1">
+                            <button class="btn btn-primary w-100" onclick="addToOrder('alohapineapple', 20, 'qty-alohapineapple')">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card menu-card h-100 text-center">
+                        <img src="images/bbqburger.jpg" class="card-img-top item-img" alt="bbqburger">
+                        <div class="card-body">
+                            <h5 class="card-title">bbqburger</h5>
+                            <p class="text-muted">190 PHP</p>
+                            <input type="number" id="qty-bbqburger" class="form-control mb-2" value="1" min="1">
+                            <button class="btn btn-primary w-100" onclick="addToOrder('bbqburger', 20, 'qty-bbqburger')">Add to order</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 sidebar p-4">
+            <h2 class="fw-bold mb-4">Ordered Items</h2>
+            <div id="order-list" class="mb-4">
+                </div>
+
+            <div class="total-section">
+                <div class="d-flex justify-content-between mb-3">
+                    <h3 class="fw-bold">Total:</h3>
+                    <h3 class="fw-bold text-primary"><span id="total-amount">0</span> PHP</h3>
+                </div>
+                <input type="number" id="cash-input" class="form-control form-control-lg mb-3" placeholder="Enter Cash">
+                <div class="d-flex gap-2">
+                    <button class="btn btn-success btn-lg flex-grow-1" onclick="processPayment()">Pay!</button>
+                    <button class="btn btn-outline-dark btn-lg" onclick="window.print()">🖨️</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
